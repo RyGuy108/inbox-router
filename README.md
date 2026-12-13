@@ -17,6 +17,36 @@ One engine, two uses:
 Standard library only. Python 3.9+. Input is text that has already been
 OCRed; the routing is the part that needs care.
 
+## See it run
+
+These come from running the CLI on the sample documents in `examples/`. The two reports are the tool's Markdown output (`--out`), rendered as a page.
+
+![Clinic inbox report: seven documents routed, held for review or caught as duplicates](docs/images/clinic-inbox.png)
+
+1. **Urgent result:** a pathology result with matching Medicare number, date of birth and name files itself to Dr Nguyen and is marked high priority because it says ABNORMAL.
+2. **Conflict:** name and date of birth match P005, but the Medicare number on the fax is a different valid number, so it goes to the front desk.
+3. **Two Sam Taylors:** the letter has only a name, which fits two patients equally, so it waits for a person.
+4. **Duplicate:** a resent fax with the same sender and content is caught.
+5. **Bad check digit:** a Medicare number with one wrong digit is ignored rather than trusted, and the result still files on name and date of birth.
+
+![Order inbox report: five emailed purchase orders checked against the price list](docs/images/order-inbox.png)
+
+1. **Price and part checks:** HX-200 quoted below the price list and an unknown part ZZ-999 send the order to the desk.
+2. **Free mail sender:** the customer's name is in the text, but a gmail.com sender is not enough to file on its own.
+3. **Pack size:** 120 gaskets is not a multiple of the pack size of 50.
+4. **Resent PO:** the forwarded copy of PO 4500123 is caught as a duplicate by customer and PO number.
+5. **Clean order:** the one order that passes every check becomes an ERP draft.
+
+![Terminal: one fax, the patient record, its audit log entry, the ERP draft and a second run](docs/images/audit-trail.png)
+
+1. **Input:** the OCRed fax text for fax-0415, with its Medicare number.
+2. **Record:** the patient record has a different Medicare number.
+3. **Audit log:** the decision and its reasons as written to `audit.jsonl`.
+4. **ERP draft:** `drafts.json` holds the checked order with customer-specific pricing for BR-115.
+5. **Rerun:** running the same inbox again against the same ledger files nothing twice.
+
+To reproduce: `pip install .`, then run the commands shown at the top of each image from the repo root.
+
 ## Why
 
 **General practice.** Australian clinics still receive much of their
