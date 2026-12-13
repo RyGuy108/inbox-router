@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inbox-router"
+version = "0.1.0"
+description = "Route inbound documents to the right record, or to a person when unsure: clinic results and purchase orders"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+inbox-router = "inboxrouter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["inboxrouter*"]

@@ -1,0 +1,6 @@
+id,first,last,dob,medicare,usual_doctor
+P001,Jane,Citizen,1981-03-14,2123456701,Dr Mai Nguyen
+P002,John,Citizen,1979-07-02,3950123491,Dr Tom Walsh
+P003,Sam,Taylor,1992-01-20,,Dr Tom Walsh
+P004,Sam,Taylor,1964-09-09,,Dr Mai Nguyen
+P005,Priya,Patel,1990-11-05,5551239801,Dr Ruth Okafor

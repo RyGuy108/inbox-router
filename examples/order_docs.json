@@ -1,0 +1,12 @@
+[
+ {"id": "mail-901", "from": "Dana Ruiz <buyer@acmefab.com>", "subject": "PO 4500123",
+  "body": "Hi, please enter PO #4500123\nHX-200  40 @ 12.50\nBR-115  20 @ 2.95\nShip by 2027-01-15\nThanks, Dana"},
+ {"id": "mail-902", "from": "Dana Ruiz <buyer@acmefab.com>", "subject": "Fwd: PO 4500123",
+  "body": "Resending in case it got lost. PO #4500123\nHX-200 40 @ 12.50\nBR-115 20 @ 2.95"},
+ {"id": "mail-903", "from": "purchasing@northline.io", "subject": "Order",
+  "body": "Purchase Order: NL-7781\nHX-200 qty 20 x $11.00\nZZ-999 qty 5\nNeed by 2027-01-20"},
+ {"id": "mail-904", "from": "mike.delta.machining@gmail.com", "subject": "order",
+  "body": "From Delta Machining. PO 3321\nGS-40 100"},
+ {"id": "mail-905", "from": "ops@northline.io", "subject": "PO NL-7790",
+  "body": "PO NL-7790\nGS-40 120 @ 0.80"}
+]

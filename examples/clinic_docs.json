@@ -1,0 +1,16 @@
+[
+ {"id": "fax-0412", "from": "results@lab.example", "subject": "Pathology result",
+  "body": "Dear Dr Nguyen\nPatient: CITIZEN, Jane\nDOB: 14/03/1981\nMedicare No: 2123 45670 1\nFull blood count. Haemoglobin 82 g/L ABNORMAL. Phoned to practice."},
+ {"id": "email-0413", "from": "ward7@hospital.example", "subject": "Discharge summary",
+  "body": "Name: John Citizen  DOB 02/07/1979\nDischarged 11/12/2026 after admission for cellulitis."},
+ {"id": "scan-0414", "from": "scanner@practice.example", "subject": "Specialist letter",
+  "body": "Re: Sam Taylor\nThank you for referring this patient to the cardiology clinic."},
+ {"id": "fax-0415", "from": "imaging@rad.example", "subject": "Ultrasound report",
+  "body": "Patient: Priya Patel\nDOB: 05/11/1990\nMedicare: 4287651071\nUltrasound abdomen: normal study."},
+ {"id": "fax-0416", "from": "results@lab.example", "subject": "Pathology result",
+  "body": "Dear Dr Nguyen\nPatient: CITIZEN, Jane\nDOB: 14/03/1981\nMedicare No: 2123 45670 1\nFull blood count. Haemoglobin 82 g/L ABNORMAL. Phoned to practice."},
+ {"id": "email-0417", "from": "physio@clinic.example", "subject": "Referral",
+  "body": "Patient: Alex Morgan\nDOB: 30/06/1988\nPlease see for knee rehab."},
+ {"id": "fax-0418", "from": "results@lab.example", "subject": "Pathology result",
+  "body": "Patient: Patel, Priya\nDOB: 05/11/1990\nMedicare: 5551 23981 1\nHbA1c 5.4%."}
+]
